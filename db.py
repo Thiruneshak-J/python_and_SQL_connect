@@ -1,6 +1,6 @@
 from tabulate import tabulate;
 import mysql.connector;
-con=mysql.connector.connect(host="localhost",user="root",password="thiru123",database="python_db")
+con=mysql.connector.connect(host="localhost",user="root",password="*******",database="python_db")
 
 def insert(name,age,dept,city):
     res=con.cursor()
@@ -67,6 +67,7 @@ while True:
     
     else:
         print("invalid , enter correct choice")
+
 
 
 
